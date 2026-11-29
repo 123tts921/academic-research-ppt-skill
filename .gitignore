@@ -1,0 +1,9 @@
+# 第三方高校模板参考截图：仅本地使用，不上传仓库
+Academic_Research_PPT_Skill_V4.0_Package/assets/reference-images/
+
+# 系统与临时文件
+Thumbs.db
+.DS_Store
+~$*
+*.tmp
+render/
